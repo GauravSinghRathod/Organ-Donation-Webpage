@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organs Donation Webpage</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+     <header>
+            <nav class="navbar">
+          <div class="logo">
+            <img src="https://www.organindia.org/wp-content/uploads/2022/06/logo-white.png" alt="image">
+          </div>  
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate</a></li>
+             <li><a href="receivers.html">Receivers</a></li>
+             <li><a href="organ.html">Need Organs</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="support.html">Support&Feedback</a></li>
+           </ul>
+        </nav>
+        </header>
+        
+    <main>
+
+        <form action="" method="post">
+          <h2>Organ Donation Registration Form</h2>
+
+<div class="form">
+    <label for="fullName">Full Name:</label>
+    <input type="text" id="fullName" name="fullName"  placeholder="enter your name" required>
+</div>
+
+<div class="form">
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" placeholder="add your age" required>
+</div>
+
+<div class="form">
+    <label>Gender:</label>
+    <div class="radio">
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+    </div>
+</div>
+
+<div class="form">
+    <label for="bloodGroup">Blood Group:</label>
+    <select id="bloodGroup" name="bloodGroup" required>
+        <option value="">--Select--</option>
+        <option value="A+">A+</option>
+        <option value="B+">B+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+    </select>
+</div>
+
+<div class="form">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="enter your email" required>
+</div>
+
+<div class="form">
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone" placeholder="enter your phone no."  required>
+</div>
+
+<div class="form">
+    <label>Organs Willing to Donate:</label>
+    <div class="checkbox-group">
+        <label><input type="checkbox" name="organs[]" value="Heart"> Heart</label>
+        <label><input type="checkbox" name="organs[]" value="Kidney"> Kidney</label>
+        <label><input type="checkbox" name="organs[]" value="Liver"> Liver</label>
+        <label><input type="checkbox" name="organs[]" value="Eyes"> Eyes</label>
+    </div>
+</div>
+
+<div class="form">
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" rows="4" placeholder="write address here..." required></textarea>
+</div>
+
+<div class="form">
+    <label class="consent-label">
+        <input type="checkbox" id="consent" name="consent" required>
+        I consent to donate my organs and allow this information to be used by the organization.
+    </label>
+</div>
+
+<div class="form">
+    <button type="submit">Submit</button>
+</div>
+
+        </form>
+
+
+    </main>
+     <footer class="footer">
+        <h3> Connect With US</h3>
+        <p>Contact us:+91 1234567891</p>
+         <p><a href="#">terms & conditions | privacy  </a></p>
+    <p>&copy; 2025 Organ Donation  Organisation| All rights reserved.</p>
+    </footer>
+</body>
+</html>
